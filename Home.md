@@ -1,1 +1,6 @@
-Welcome to the Learning wiki!
+Home 
+
+
+
+[Resume]
+
