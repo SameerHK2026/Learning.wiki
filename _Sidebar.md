@@ -1,2 +1,0 @@
-### Navigation
-* [[resume in md]]
