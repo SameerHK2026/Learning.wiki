@@ -1,5 +1,3 @@
-# # At What Point Is a Flower Perfect?
-
 One of my hobbies is clicking pictures of flowers. One, the photos are always candid. Two, the flower does not critique the photo or demand a retake saying, “My petal has not come right!”
 
 In his excellent book on practice, *The Practicing Mind: Bringing Discipline and Focus Into Your Life*, Thomas M. Sterner asks: “At what point is a flower perfect?” 
